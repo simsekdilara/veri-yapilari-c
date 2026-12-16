@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+*.c text
+*.h text
+*.md text
